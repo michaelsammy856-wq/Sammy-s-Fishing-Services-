@@ -1,0 +1,73 @@
+	body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #CCE8FF;
+            color: #333333;
+        }
+    header {
+            background-color: #0B3D91;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+        }
+    nav {
+            background-color: #08306b;
+            padding: 10px;
+            text-align: center;
+        }
+    nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    nav a:hover {
+            text-decoration: underline;
+        }
+    section {
+            background-color: #FFFFFF;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+    h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: #0B3D91;
+        }
+    .cta {
+            background-color: #FF7A00;
+            color: white;
+            padding: 12px 20px;
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    .cta:hover {
+            background-color: #e66d00;
+        }
+	input[type=button], input[type=submit], input[type=reset] {
+		background-color:#0B3D91;
+		border: none;
+		color: white;
+		padding: 16px 32px;
+		text-decoration: none;
+		margin: 4px 2px;
+		cursor: pointer;
+		} 
+		
+		testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+	
+		.testimonial
+		{border:1px solid #ccc;padding:15px;text-align:center}
+		
+    footer {
+            background-color: #0B3D91;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    
